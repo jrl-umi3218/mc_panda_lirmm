@@ -11,7 +11,7 @@ Build-Depends: debhelper (>= 9),
                ros-@ROS_DISTRO@-libfranka,
                ros-@ROS_DISTRO@-franka-description,
                ros-@ROS_DISTRO@-xacro,
-               mc-panda
+               mc-panda,
                libmc-rtc-dev
 
 Package: mc-panda-lirmm
