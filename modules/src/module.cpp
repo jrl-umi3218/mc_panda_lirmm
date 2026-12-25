@@ -4,7 +4,6 @@
 #include <mc_panda/config.h>
 #include <mc_panda/panda.h>
 #include <mc_rbdyn/RobotModuleMacros.h>
-#include <mc_robots/api.h>
 #include <SpaceVecAlg/SpaceVecAlg>
 #include "config.h"
 
